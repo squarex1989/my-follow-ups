@@ -6,14 +6,14 @@
 # app 内更新也用它：--stage <目录> 只拼出 app 放在那儿，不装（apps/desktop/updater.cjs）。
 set -euo pipefail
 
-SITE="${FU_SITE:-https://github.com/squarex1989/my-follow-ups/releases/download/v0.1.0-20261225-160302}"
+SITE="${FU_SITE:-https://github.com/squarex1989/my-follow-ups/releases/download/v0.1.0-20261225-161203}"
 VERSION="0.1.0"
-BUILD="0.1.0+2026-12-25T16:03:02.792Z"
+BUILD="0.1.0+2026-12-25T16:12:03.656Z"
 ELECTRON_VERSION="38.8.6"
 ELECTRON_SHA256="8a9238f83e440394f4165a3a48e67625d4d00b9d45b5264e9552c144960b7523"
 ELECTRON_URLS="https://github.com/electron/electron/releases/download/v38.8.6/electron-v38.8.6-darwin-arm64.zip https://npmmirror.com/mirrors/electron/38.8.6/electron-v38.8.6-darwin-arm64.zip"
-CODE_FILE="app-0.1.0-20261225-160302.tgz"
-CODE_SHA256="c65704b4fcaf38ce60525f67ebc6b722e7bb3d595e326f8b7900c37220caa405"
+CODE_FILE="app-0.1.0-20261225-161203.tgz"
+CODE_SHA256="434f25c87f0fb0bbdc9c71187a107a6897a8b7306812d8ddf56d1ada04d0974e"
 NAME="My Follow-ups"
 BUNDLE_ID="local.followups.desktop"
 DEST_DIR="${FU_INSTALL_DIR:-/Applications}"
