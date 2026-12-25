@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="100 100 824 824">
+  <!-- 和 scripts/make-icons.mjs 里 Claude 橙的 app 图标是同一张图（1024 网格），改一边要改另一边 -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff7f2"/><stop offset="1" stop-color="#ffe4d7"/></linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ec8f6d"/><stop offset="1" stop-color="#d2613c"/></linearGradient>
+  </defs>
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#bg)"/>
+  <rect x="251" y="292" width="522" height="384" rx="48" fill="#ffd4c2"/>
+  <rect x="416" y="704" width="192" height="28" rx="14" fill="#fcc0a8"/>
+  <rect x="594" y="251" width="206" height="468" rx="48" fill="url(#panel)"/>
+  <rect x="635" y="388" width="125" height="28" rx="14" fill="#fff"/>
+  <rect x="635" y="457" width="90" height="28" rx="14" fill="#fff"/>
+  <rect x="635" y="525" width="111" height="28" rx="14" fill="#fff"/>
+  <path d="M697 270 Q703 312 745 318 Q703 324 697 366 Q691 324 649 318 Q691 312 697 270 Z" fill="#ffd95e"/>
+</svg>

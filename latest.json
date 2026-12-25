@@ -1,0 +1,34 @@
+{
+  "manifest": {
+    "version": "0.1.0",
+    "build": "0.1.0+2026-12-25T16:03:02.792Z",
+    "arch": "arm64",
+    "electron": {
+      "version": "38.8.6",
+      "sha256": "8a9238f83e440394f4165a3a48e67625d4d00b9d45b5264e9552c144960b7523",
+      "size": 111357589,
+      "urls": [
+        "https://github.com/electron/electron/releases/download/v38.8.6/electron-v38.8.6-darwin-arm64.zip",
+        "https://npmmirror.com/mirrors/electron/38.8.6/electron-v38.8.6-darwin-arm64.zip"
+      ]
+    },
+    "installer": {
+      "url": "https://github.com/squarex1989/my-follow-ups/releases/download/v0.1.0-20261225-160302/install.sh",
+      "sha256": "1045f26f4b74bfdb59641cf091fdeee829bcf4e1eb2d56d17593b47cf350652a",
+      "size": 6819
+    },
+    "code": {
+      "url": "https://github.com/squarex1989/my-follow-ups/releases/download/v0.1.0-20261225-160302/app-0.1.0-20261225-160302.tgz",
+      "sha256": "c65704b4fcaf38ce60525f67ebc6b722e7bb3d595e326f8b7900c37220caa405",
+      "size": 1196270,
+      "files": "dbb7fb87f26fb7c3e5c62e3766569c52752adb7461ce8cf70e5362c34e42af5d"
+    },
+    "dmg": {
+      "url": "https://github.com/squarex1989/my-follow-ups/releases/download/v0.1.0-20261225-160302/My-Follow-ups.dmg",
+      "sha256": "9e633a2ca4884eb30d54602c7c2485c85a17ddec024b2ad08cbe49713d2a71fe",
+      "size": 124088636
+    },
+    "notes": null
+  },
+  "sig": "reo1lOn1oMYOuxjEuAexYN1VSkXAsO5376EdIuGbUYWY4QaIuLWekh4QHizIHqjT2Tjxr3afikxrFX4LVEwjAA=="
+}
