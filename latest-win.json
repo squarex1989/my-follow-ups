@@ -1,0 +1,24 @@
+{
+  "manifest": {
+    "version": "0.1.0",
+    "build": "0.1.0+2026-12-27T15:38:28.035Z",
+    "platform": "win32",
+    "arch": "x64",
+    "electron": {
+      "version": "38.8.6"
+    },
+    "setup": {
+      "url": "https://github.com/squarex1989/my-follow-ups/releases/download/v0.1.0-20261227-153828/My-Follow-ups-Setup.exe",
+      "sha256": "c157f15de4eae53ec58ec25906ca813b33b4bffa62f937f0853625ceac82ea45",
+      "size": 126908853
+    },
+    "code": {
+      "url": "https://github.com/squarex1989/my-follow-ups/releases/download/v0.1.0-20261227-153828/app-win-0.1.0-20261227-153828.tgz",
+      "sha256": "eac509fa2536c33af0aa12c8d3812ee9b4fc878c2c02b04f7c7e274537cdb7cb",
+      "size": 1747611,
+      "files": "4f287c11d19c1a882325b38aabb1338f3076a53c33914d6fc20d3eb709d6da25"
+    },
+    "notes": null
+  },
+  "sig": "fQFJbJuCtLFOmWiWxFgrV6zqz5QlyfKluBysbAsWn9HYhunS8wlxB3z7dufaMQvM1clwmbbRO1Q9im4vUa4UBQ=="
+}
