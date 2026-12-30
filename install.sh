@@ -1,20 +1,21 @@
 #!/bin/bash
-# My Follow-ups 安装 / 更新。在「终端」里运行：
+# My Sticky 安装 / 更新。在「终端」里运行：
 #   curl -fsSL https://squarex1989.github.io/my-follow-ups/install.sh | bash
-# 下载 Electron（官方发布包，按写死的 sha256 校验）和 My Follow-ups 的代码，拼成 app，装进「应用程序」再打开。
+# 下载 Electron（官方发布包，按写死的 sha256 校验）和 My Sticky 的代码，拼成 app，装进「应用程序」再打开。
 # 已经装了同一版 Electron 的，直接拿装好的那份换掉代码，不再下载 Electron。
 # app 内更新也用它：--stage <目录> 只拼出 app 放在那儿，不装（apps/desktop/updater.cjs）。
 set -euo pipefail
 
-SITE="${FU_SITE:-https://github.com/squarex1989/my-follow-ups/releases/download/v0.1.0-20261227-153828}"
+SITE="${FU_SITE:-https://github.com/squarex1989/my-follow-ups/releases/download/v0.1.0-20261230-154523}"
 VERSION="0.1.0"
-BUILD="0.1.0+2026-12-27T15:38:28.035Z"
+BUILD="0.1.0+2026-12-30T15:45:23.953Z"
 ELECTRON_VERSION="38.8.6"
 ELECTRON_SHA256="8a9238f83e440394f4165a3a48e67625d4d00b9d45b5264e9552c144960b7523"
 ELECTRON_URLS="https://github.com/electron/electron/releases/download/v38.8.6/electron-v38.8.6-darwin-arm64.zip https://npmmirror.com/mirrors/electron/38.8.6/electron-v38.8.6-darwin-arm64.zip"
-CODE_FILE="app-0.1.0-20261227-153828.tgz"
-CODE_SHA256="8e38db5210a27e69d9703d0acc28b6b575ab90fe39ff30bdb366dbea95faac24"
-NAME="My Follow-ups"
+CODE_FILE="app-0.1.0-20261230-154523.tgz"
+CODE_SHA256="503a544c548c5043fcb0765d811d85e75041543e1d3d6a9172008189c3c3fc8a"
+DISPLAY="My Sticky"
+NAME="My Follow-ups"  # Keep the update staging name and executable compatible with installed versions.
 BUNDLE_ID="local.followups.desktop"
 DEST_DIR="${FU_INSTALL_DIR:-/Applications}"
 
@@ -42,18 +43,20 @@ done
 WORK="$(mktemp -d "${TMPDIR:-/tmp}/follow-ups-install.XXXXXX")"
 trap 'rm -rf "$WORK"' EXIT
 sha() { shasum -a 256 "$1" | cut -d' ' -f1; }
-fetch() { curl -fsSL --proto "=https" --proto-redir "=https" --retry 2 --connect-timeout 15 "$1" -o "$2"; }
+fetch() { curl -fsSL --retry 2 --connect-timeout 15 "$1" -o "$2"; }
 
 # 1. 代码
 if [ -z "$CODE" ]; then
-  say "下载 My Follow-ups ${VERSION}…" "Downloading My Follow-ups ${VERSION}…"
+  say "下载 My Sticky ${VERSION}…" "Downloading My Sticky ${VERSION}…"
   CODE="$WORK/code.tgz"
   fetch "$SITE/$CODE_FILE" "$CODE" || die "下载失败，请检查网络后重试。" "Download failed. Check your connection and try again."
 fi
 [ "$(sha "$CODE")" = "$CODE_SHA256" ] || die "下载的代码校验对不上" "The downloaded code failed its checksum"
 
 # 2. Electron：已经装了同一版的，拿装好的那份；否则下载官方的
-installed="${BASE:-$DEST_DIR/$NAME.app}"
+DEST="$DEST_DIR/$DISPLAY.app"
+if [ ! -d "$DEST" ] && [ -d "$DEST_DIR/$NAME.app" ]; then DEST="$DEST_DIR/$NAME.app"; fi
+installed="${BASE:-$DEST}"
 ev() { plutil -extract CFBundleVersion raw "$1/Contents/Frameworks/Electron Framework.framework/Resources/Info.plist" 2>/dev/null || true; }
 APP="$WORK/$NAME.app"
 if [ -z "$ELECTRON" ] && [ -d "$installed" ] && [ "$(ev "$installed")" = "$ELECTRON_VERSION" ]; then
@@ -83,7 +86,7 @@ mkdir -p "$APP/Contents/Resources/app"
 tar -xzf "$CODE" -C "$APP/Contents/Resources/app"
 cp "$APP/Contents/Resources/app/apps/desktop/assets/icon.icns" "$APP/Contents/Resources/electron.icns"
 P="$APP/Contents/Info.plist"
-for kv in "CFBundleName=$NAME" "CFBundleDisplayName=$NAME" "CFBundleExecutable=$NAME" "CFBundleIdentifier=$BUNDLE_ID" \
+for kv in "CFBundleName=$DISPLAY" "CFBundleDisplayName=$DISPLAY" "CFBundleExecutable=$NAME" "CFBundleIdentifier=$BUNDLE_ID" \
   "CFBundleShortVersionString=$VERSION" "CFBundleVersion=$VERSION" "NSHumanReadableCopyright="; do
   plutil -replace "${kv%%=*}" -string "${kv#*=}" "$P"
 done
@@ -97,19 +100,18 @@ if [ -n "$STAGE" ]; then
 fi
 
 # 4b. 装进「应用程序」：开着的先关掉（后台不用管，新版本打开时会换掉旧的后台）
-DEST="$DEST_DIR/$NAME.app"
 # 「应用程序」写不了，但装着的 app 是你的（比如装的时候是管理员、现在不是了）：只换 app 里面的 Contents
 INSIDE=
 if [ ! -w "$DEST_DIR" ]; then
   if [ -d "$DEST" ] && [ -w "$DEST" ] && [ -w "$DEST/Contents" ]; then INSIDE=1
   else die "没有权限写 ${DEST_DIR}。可以装到自己的「应用程序」：FU_INSTALL_DIR=~/Applications 再运行一次" "Can't write to $DEST_DIR. Install to your own folder instead: run again with FU_INSTALL_DIR=~/Applications"; fi
 fi
-running() { pgrep -f "$DEST_DIR/$NAME.app/Contents/MacOS/$NAME" >/dev/null 2>&1; }
+running() { pgrep -f "$DEST/Contents/MacOS/$NAME" >/dev/null 2>&1; }
 if running; then
-  say "先关掉正在运行的 My Follow-ups…" "Closing the running My Follow-ups…"
-  osascript -e "quit app \"$NAME\"" >/dev/null 2>&1 || true
+  say "先关掉正在运行的 My Sticky…" "Closing the running My Sticky…"
+  osascript -e "quit app id \"$BUNDLE_ID\"" >/dev/null 2>&1 || true
   i=0; while running && [ $i -lt 50 ]; do sleep 0.2; i=$((i + 1)); done
-  running && pkill -f "$DEST_DIR/$NAME.app/Contents/MacOS/$NAME" || true
+  running && pkill -f "$DEST/Contents/MacOS/$NAME" || true
   sleep 1
 fi
 if [ -n "$INSIDE" ]; then

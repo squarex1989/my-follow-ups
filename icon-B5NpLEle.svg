@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="1024" height="1024" fill="none">
+<title>My Sticky · 暮光</title>
+<defs>
+  <path id="tile" d="
+    M82 23.5H158
+    C178 23.5 188 23.5 196.9 28.25C203.15 31.6 208.4 36.85 211.75 43.1C216.5 52 216.5 62 216.5 82V158
+    C216.5 178 216.5 188 211.75 196.9C208.4 203.15 203.15 208.4 196.9 211.75C188 216.5 178 216.5 158 216.5H82
+    C62 216.5 52 216.5 43.1 211.75C36.85 208.4 31.6 203.15 28.25 196.9C23.5 188 23.5 178 23.5 158V82
+    C23.5 62 23.5 52 28.25 43.1C31.6 36.85 36.85 31.6 43.1 28.25C52 23.5 62 23.5 82 23.5Z"/>
+  <linearGradient id="porcelain" x2="0" y2="1">
+    <stop stop-color="#fff"/><stop offset=".32" stop-color="#fdfdfe"/><stop offset="1" stop-color="#ebedf2"/>
+  </linearGradient>
+  <filter id="tile-shadow" filterUnits="userSpaceOnUse" x="0" y="0" width="240" height="240" color-interpolation-filters="sRGB">
+    <feDropShadow dy="4.4" dx="0" stdDeviation="5.2" flood-color="#232237" flood-opacity=".17"/>
+    <feDropShadow dy="1.6" dx="0" stdDeviation="1.4" flood-color="#2c2634" flood-opacity=".16"/>
+  </filter>
+  <filter id="paper-shadow" filterUnits="userSpaceOnUse" x="-45" y="-45" width="290" height="290" color-interpolation-filters="sRGB">
+    <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#705126" flood-opacity="0.24"/>
+    <feDropShadow dx="0" dy="1.8" stdDeviation="2.2" flood-color="#80510c" flood-opacity=".16"/>
+  </filter>
+<linearGradient id="yellow" gradientUnits="userSpaceOnUse" x1="58" y1="-12" x2="96" y2="214"><stop offset="0" stop-color="#fff9b5" stop-opacity="1"/><stop offset="0.5" stop-color="#fff09d" stop-opacity="1"/><stop offset="1" stop-color="#ffe17a" stop-opacity="1"/></linearGradient>
+<linearGradient id="lip" gradientUnits="userSpaceOnUse" x1="5" y1="208" x2="210" y2="2"><stop offset="0" stop-color="#d59831" stop-opacity="1"/><stop offset="0.5" stop-color="#e4b03b" stop-opacity="1"/><stop offset="1" stop-color="#fff495" stop-opacity="1"/></linearGradient>
+<linearGradient id="edge" gradientUnits="userSpaceOnUse" x1="33" y1="-7" x2="111" y2="163"><stop offset="0" stop-color="#fffef3" stop-opacity="0.84"/><stop offset="0.33" stop-color="#ffffed" stop-opacity="0.22"/><stop offset="1" stop-color="#ffc541" stop-opacity="0.1"/></linearGradient>
+<linearGradient id="colour" gradientUnits="userSpaceOnUse" x1="0" y1="77" x2="87" y2="2"><stop offset="0" stop-color="#525ffe" stop-opacity="1"/><stop offset="0.4" stop-color="#7136e9" stop-opacity="1"/><stop offset="0.67" stop-color="#c14bed" stop-opacity="1"/><stop offset="1" stop-color="#ff8552" stop-opacity="1"/></linearGradient>
+<radialGradient id="a0" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(0 87) rotate(0) scale(40 56)"><stop offset="0" stop-color="#7cd4ff" stop-opacity="0.96"/><stop offset="0.36" stop-color="#7cd4ff" stop-opacity="0.768"/><stop offset="1" stop-color="#7cd4ff" stop-opacity="0"/></radialGradient>
+<radialGradient id="a1" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(84 1) rotate(0) scale(49 45)"><stop offset="0" stop-color="#ffa66a" stop-opacity="0.94"/><stop offset="0.36" stop-color="#ffa66a" stop-opacity="0.752"/><stop offset="1" stop-color="#ffa66a" stop-opacity="0"/></radialGradient>
+<radialGradient id="a2" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(2 -6) rotate(0) scale(42 34)"><stop offset="0" stop-color="#e6bcff" stop-opacity="0.89"/><stop offset="0.36" stop-color="#e6bcff" stop-opacity="0.7120000000000001"/><stop offset="1" stop-color="#e6bcff" stop-opacity="0"/></radialGradient>
+<linearGradient id="bent" gradientUnits="userSpaceOnUse" x1="19" y1="22" x2="52" y2="52"><stop offset="0" stop-color="#482895" stop-opacity="0.04"/><stop offset="0.4" stop-color="#340c83" stop-opacity="0.05"/><stop offset="0.78" stop-color="#b8a3ff" stop-opacity="0.08"/><stop offset="0.94" stop-color="#fff4de" stop-opacity="0.25"/><stop offset="1" stop-color="#432686" stop-opacity="0.08"/></linearGradient>
+<linearGradient id="foil" gradientUnits="userSpaceOnUse" x1="4" y1="4" x2="43" y2="43"><stop offset="0" stop-color="#fffffb" stop-opacity="0.54"/><stop offset="0.35" stop-color="#fff6e9" stop-opacity="0.29"/><stop offset="1" stop-color="#ffd6ff" stop-opacity="0.15"/></linearGradient>
+<filter id="contact" x="-70" y="-70" width="280" height="280" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2.2"/></filter><filter id="cast" x="-70" y="-70" width="280" height="280" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="5.5"/></filter><filter id="diffuse" x="-70" y="-70" width="280" height="280" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="11"/></filter>
+<path id="sheet" d="M10 22Q10 0 32 0H168Q190 0 190 22V128L118 200H32Q10 200 10 178Z"/>
+<clipPath id="bound"><use href="#sheet" fill="white" /></clipPath>
+<clipPath id="dogear"><path d="M0 100C5 78 4 52 1 29C-1 8 8 0 29 0L100 0L0 100Z" fill="white" /></clipPath>
+</defs>
+<g id="frame" filter="url(#tile-shadow)">
+  <use href="#tile" fill="url(#porcelain)" stroke="#262137" stroke-opacity=".15" stroke-width="1"/>
+  <use href="#tile" transform="translate(1.68 1.68) scale(.986)" stroke="white" stroke-opacity=".78" stroke-width="1.6"/>
+</g>
+<g id="paper" transform="translate(120.7 119.5) scale(.685) rotate(-7) translate(-100 -100)">
+<use href="#sheet" fill="#f5d468" stroke="#b27820" stroke-opacity="0.38" stroke-width="2.6" filter="url(#paper-shadow)"/>
+<use href="#sheet" fill="url(#lip)" transform="translate(0 2.3)"/>
+<use href="#sheet" fill="url(#yellow)" />
+<g clip-path="url(#bound)">
+<path id="ruling" d="M32.5 40H167.5M32.5 70H167.5M32.5 100H167.5M32.5 130H101M32.5 160H101" fill="none" stroke="#995d1b" stroke-width="2" stroke-opacity=".37" stroke-linecap="round"/>
+<use href="#sheet" fill="none" stroke="url(#edge)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<g transform="translate(118 128) scale(0.72)">
+<path d="M0 100C5 78 4 52 1 29C-1 8 8 0 29 0L100 0L0 100Z" fill="#793f19" transform="translate(-7 0)" opacity="0.25" filter="url(#diffuse)"/>
+<path d="M0 100C5 78 4 52 1 29C-1 8 8 0 29 0L100 0L0 100Z" fill="#793f19" transform="translate(-4 -1)" opacity=".18" filter="url(#cast)"/>
+<path d="M0 100C5 78 4 52 1 29C-1 8 8 0 29 0L100 0L0 100Z" fill="#793f19" transform="translate(-1.4 0)" opacity=".23" filter="url(#contact)"/>
+</g></g>
+<g transform="translate(118 128) scale(0.72)">
+<path d="M0 100C5 78 4 52 1 29C-1 8 8 0 29 0L100 0L0 100Z" fill="url(#colour)" />
+<g clip-path="url(#dogear)">
+<path d="M0 100C5 78 4 52 1 29C-1 8 8 0 29 0L100 0L0 100Z" fill="url(#a0)" /><path d="M0 100C5 78 4 52 1 29C-1 8 8 0 29 0L100 0L0 100Z" fill="url(#a1)" /><path d="M0 100C5 78 4 52 1 29C-1 8 8 0 29 0L100 0L0 100Z" fill="url(#a2)" />
+<path d="M0 100C5 78 4 52 1 29C-1 8 8 0 29 0L100 0L0 100Z" fill="url(#bent)" />
+<path d="M0 100C5 78 4 52 1 29C-1 8 8 0 29 0L100 0L0 100Z" fill="none" stroke="url(#foil)" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<path d="M0 100C5 78 4 52 1 29C-1 8 8 0 29 0L100 0" fill="none" stroke="#fff9f7" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round" opacity=".57"/>
+</g>
+</g></svg>

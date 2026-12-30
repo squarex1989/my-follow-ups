@@ -1,7 +1,7 @@
 {
   "manifest": {
     "version": "0.1.0",
-    "build": "0.1.0+2026-12-27T15:38:28.035Z",
+    "build": "0.1.0+2026-12-30T15:45:23.953Z",
     "arch": "arm64",
     "electron": {
       "version": "38.8.6",
@@ -13,22 +13,22 @@
       ]
     },
     "installer": {
-      "url": "https://github.com/squarex1989/my-follow-ups/releases/download/v0.1.0-20261227-153828/install.sh",
-      "sha256": "ef8e25b8a57a30a326dba39d75b83130c0616a8eac515908ea6a11c83d11209a",
-      "size": 6819
+      "url": "https://github.com/squarex1989/my-follow-ups/releases/download/v0.1.0-20261230-154523/install.sh",
+      "sha256": "11dd6e4075b0bd16a5598076347d0ae197f8f73cab2571519af0e623c9f5321c",
+      "size": 6922
     },
     "code": {
-      "url": "https://github.com/squarex1989/my-follow-ups/releases/download/v0.1.0-20261227-153828/app-0.1.0-20261227-153828.tgz",
-      "sha256": "8e38db5210a27e69d9703d0acc28b6b575ab90fe39ff30bdb366dbea95faac24",
-      "size": 1664304,
-      "files": "2b44f38fcae8d851b15e11e7b7d442ae250df07a9f8506e4c4f1e9765e495c3b"
+      "url": "https://github.com/squarex1989/my-follow-ups/releases/download/v0.1.0-20261230-154523/app-0.1.0-20261230-154523.tgz",
+      "sha256": "503a544c548c5043fcb0765d811d85e75041543e1d3d6a9172008189c3c3fc8a",
+      "size": 5017968,
+      "files": "08c8e14d7c8264d5f3b56892dd161005f667c6d4b40ddad8357150a89891ac9f"
     },
     "dmg": {
-      "url": "https://github.com/squarex1989/my-follow-ups/releases/download/v0.1.0-20261227-153828/My-Follow-ups.dmg",
-      "sha256": "b119131f1ceadf64c730134231637aa1ceef767df5a22c492a629d51f61eb0d6",
-      "size": 124352002
+      "url": "https://github.com/squarex1989/my-follow-ups/releases/download/v0.1.0-20261230-154523/My-Follow-ups.dmg",
+      "sha256": "6d56fda3ebde7776eaf0bcd9a0d65cb38faf30d6d337aef680d3a20b23f4cfe8",
+      "size": 127966666
     },
     "notes": null
   },
-  "sig": "42bau7JOlpjjw2ZqiOYp4w4zrp1sR5oAvdl4K3xOtQPZNRuOlmUdt+XVqhfDzIDwfnEm5GzKNM4pdlZr5wqgAw=="
+  "sig": "crhn2ff0RneN/jM6zxsXoclxhU+OQdjzTZscx6wD7qhYCgWa48Gvqyq9qMjY45SvQFIM/BKnzXVCC+mK9FcSCw=="
 }
